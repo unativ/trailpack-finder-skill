@@ -31,6 +31,6 @@ Units: liters, kilograms, centimeters; torso and hip ranges in inches.
 
 ## Worked example
 
-"Hut-to-hut trek, 30L, as light as possible, torso 19 inches":
-`GET /api/packs?cat=daypack&torso=19&vmin=28&vmax=35&wmax=1.1&sort=lightest&limit=5`
+"Hut-to-hut trek, as light as possible, torso 19 inches":
+`GET /api/packs?cat=daypack&torso=19&vmin=20&vmax=30&wmax=1.1&sort=lightest&limit=5`
 Then compare the top two or three with `/api/compare` and recommend one, with citations.
