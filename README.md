@@ -10,6 +10,8 @@ Copy `SKILL.md` into your agent's skills directory (for example `~/.claude/skill
 
 - "Find the lightest hiking packs that fit a 19 inch torso and weigh under 1.1 kg."
 - "Which packs from 50 to 65 liters take a bear canister?"
+- "My torso is 16 inches. Which packs from 45 to 60 liters fit me, and in which size?"
+- "I like the Osprey Exos 58. What else should I look at?"
 - "Compare the Osprey Exos 58 and the Atmos AG 65."
 
 More, with the request behind each: [SKILL.md](SKILL.md). With today's counts: https://trailpackfinder.com/llms.txt
@@ -22,7 +24,7 @@ No key needed, streamable HTTP:
 claude mcp add --transport http trailpack-finder https://trailpackfinder.com/mcp
 ```
 
-Tools: `search_packs`, `compare_packs`. Also listed in the official MCP Registry as `io.github.unativ/trailpack-finder`.
+Tools: `search_packs`, `find_fit`, `lightest_packs`, `get_alternatives`, `compare_packs`, `search_guides`, `read_guide`. The guides are also MCP resources. Also listed in the official MCP Registry as `io.github.unativ/trailpack-finder`.
 
 ## Or use the HTTP API
 
