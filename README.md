@@ -1,10 +1,18 @@
 # Trailpack Finder skill for AI agents
 
-A skill that teaches an AI agent to find and compare hiking backpacks using [Trailpack Finder](https://trailpackfinder.com) data: 450 packs with maker specs, torso/hip fit ranges, weights and dated prices. Specs are sourced and never estimated.
+A skill that teaches an AI agent to find and compare hiking backpacks using [Trailpack Finder](https://trailpackfinder.com) data: maker specs, torso/hip fit ranges, weights and dated prices for 766 packs sold today (counted on 2026-12-31; `total` in [this answer](https://trailpackfinder.com/api/packs?limit=1) is the current number). Specs are sourced and never estimated.
 
 ## Install
 
 Copy `SKILL.md` into your agent's skills directory (for example `~/.claude/skills/trailpack-finder/SKILL.md` for Claude Code), or point your agent at this repository.
+
+## Try it
+
+- "Find the lightest hiking packs that fit a 19 inch torso and weigh under 1.1 kg."
+- "Which packs from 50 to 65 liters take a bear canister?"
+- "Compare the Osprey Exos 58 and the Atmos AG 65."
+
+More, with the request behind each: [SKILL.md](SKILL.md). With today's counts: https://trailpackfinder.com/llms.txt
 
 ## Or connect the MCP server directly
 
